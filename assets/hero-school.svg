@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#80c8ff"/><stop offset="1" stop-color="#e9f5ff"/></linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dcecff"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c6eb6"/><stop offset="1" stop-color="#8dd3ff"/></linearGradient>
+  </defs>
+  <rect width="760" height="640" fill="url(#sky)"/>
+  <circle cx="630" cy="92" r="48" fill="#fff8b8" opacity=".75"/>
+  <g fill="#fff" opacity=".8"><ellipse cx="150" cy="95" rx="85" ry="22"/><ellipse cx="505" cy="150" rx="70" ry="18"/></g>
+  <path d="M0 480c170-68 344-38 760-90v250H0Z" fill="#7bc79a"/>
+  <path d="M0 530c208-56 425-45 760-78v188H0Z" fill="#46a875"/>
+  <g transform="translate(82 200)">
+    <path d="M30 74 292 0l275 74v260H30Z" fill="url(#wall)"/>
+    <path d="M0 88 292 0l304 88-11 36L292 43 11 124Z" fill="#0b2b55"/>
+    <rect x="230" y="74" width="124" height="260" fill="#eff7ff"/>
+    <rect x="255" y="104" width="74" height="59" rx="4" fill="url(#glass)"/>
+    <path d="M292 104v59M255 134h74" stroke="#d9f0ff" stroke-width="5"/>
+    <rect x="255" y="198" width="74" height="136" rx="5" fill="#0b2b55"/>
+    <rect x="273" y="221" width="38" height="113" fill="url(#glass)"/>
+    <g fill="url(#glass)"><rect x="62" y="118" width="68" height="48" rx="4"/><rect x="160" y="92" width="47" height="74" rx="4"/><rect x="384" y="92" width="47" height="74" rx="4"/><rect x="456" y="118" width="68" height="48" rx="4"/><rect x="62" y="213" width="68" height="48" rx="4"/><rect x="160" y="213" width="47" height="48" rx="4"/><rect x="384" y="213" width="47" height="48" rx="4"/><rect x="456" y="213" width="68" height="48" rx="4"/></g>
+    <g stroke="#d9f0ff" stroke-width="4"><path d="M96 118v48M62 142h68M183 92v74M160 130h47M407 92v74M384 130h47M490 118v48M456 142h68"/></g>
+    <rect x="162" y="35" width="260" height="38" rx="19" fill="#1672e8"/>
+    <text x="292" y="60" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">PUBLIC SCHOOL</text>
+  </g>
+  <g transform="translate(145 493)">
+    <g transform="translate(0 0)"><circle cx="24" cy="20" r="16" fill="#f3ba87"/><path d="M7 18c0-24 34-24 34 0-11-6-22-6-34 0Z" fill="#3c2c2b"/><path d="M2 79c2-34 9-46 22-46s20 12 22 46Z" fill="#ffd25e"/><path d="m11 79 2 46M36 79l2 46" stroke="#132f57" stroke-width="10"/><path d="m5 49-17 25m54-25 18 20" stroke="#f3ba87" stroke-width="8" stroke-linecap="round"/></g>
+    <g transform="translate(88 8)"><circle cx="24" cy="20" r="16" fill="#9a654b"/><path d="M7 17C8-6 41-5 41 18c-8-8-24-8-34-1Z" fill="#221c1c"/><path d="M2 79c2-34 9-46 22-46s20 12 22 46Z" fill="#1672e8"/><path d="m11 79 2 46M36 79l2 46" stroke="#071d3d" stroke-width="10"/><path d="m5 49-17 25m54-25 18 20" stroke="#9a654b" stroke-width="8" stroke-linecap="round"/></g>
+    <g transform="translate(178 -2)"><circle cx="24" cy="20" r="16" fill="#efb986"/><path d="M6 18C6-7 43-7 42 19 30 11 17 11 6 18Z" fill="#b55a35"/><path d="M2 79c2-34 9-46 22-46s20 12 22 46Z" fill="#20a875"/><path d="m11 79 2 46M36 79l2 46" stroke="#1d4167" stroke-width="10"/><path d="m5 49-17 25m54-25 18 20" stroke="#efb986" stroke-width="8" stroke-linecap="round"/></g>
+  </g>
+  <g fill="#27734d"><rect x="60" y="430" width="15" height="120" rx="7"/><circle cx="68" cy="412" r="42"/><rect x="670" y="420" width="15" height="130" rx="7"/><circle cx="678" cy="397" r="48"/></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 620">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9efff"/><stop offset="1" stop-color="#f5fbff"/></linearGradient><linearGradient id="desk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d49a5d"/><stop offset="1" stop-color="#9f6333"/></linearGradient></defs>
+  <rect width="700" height="620" fill="url(#bg)"/>
+  <rect x="62" y="55" width="576" height="286" rx="20" fill="#fff"/>
+  <rect x="90" y="84" width="520" height="226" rx="10" fill="#0b2b55"/>
+  <g fill="none" stroke="#6db9ff" stroke-width="7"><path d="M137 245c54-82 113-60 155-112 53 51 109 31 155 88 31-35 59-45 111-57"/><circle cx="205" cy="146" r="34"/><path d="M362 121h148M362 150h112"/></g>
+  <rect x="45" y="420" width="610" height="95" rx="20" fill="url(#desk)"/>
+  <path d="M95 514 70 620M600 514l25 106" stroke="#6e4326" stroke-width="18"/>
+  <g transform="translate(100 304)"><circle cx="70" cy="55" r="38" fill="#e8ad7e"/><path d="M31 50c2-58 83-58 78 5-30-19-52-18-78-5Z" fill="#26384d"/><path d="M11 185c4-86 26-116 59-116s55 30 59 116Z" fill="#1672e8"/><path d="m50 101 83 53m-116 1 79-51" stroke="#e8ad7e" stroke-width="17" stroke-linecap="round"/></g>
+  <g transform="translate(260 325)"><circle cx="70" cy="55" r="38" fill="#8f604b"/><path d="M31 48c4-55 81-56 78 7-29-19-55-20-78-7Z" fill="#191a1d"/><path d="M11 185c4-86 26-116 59-116s55 30 59 116Z" fill="#f5b942"/><path d="m48 103 85 48m-116 6 79-53" stroke="#8f604b" stroke-width="17" stroke-linecap="round"/></g>
+  <g transform="translate(430 299)"><circle cx="70" cy="55" r="38" fill="#efbc8f"/><path d="M29 52c1-61 86-61 81 5-25-22-52-21-81-5Z" fill="#ad5436"/><path d="M11 185c4-86 26-116 59-116s55 30 59 116Z" fill="#20a875"/><path d="m49 103 84 52m-116-1 79-50" stroke="#efbc8f" stroke-width="17" stroke-linecap="round"/></g>
+  <g transform="translate(294 424) rotate(-8)"><rect width="136" height="72" rx="8" fill="#fff"/><path d="M68 0v72" stroke="#dbe4ed" stroke-width="3"/><path d="m30 36 15 12 24-30m32 12h20m-20 14h14" fill="none" stroke="#1672e8" stroke-width="5" stroke-linecap="round"/></g>
+</svg>
